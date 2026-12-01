@@ -1,7 +1,7 @@
 {
  "version": 1,
  "page_title": "Other American Champion Ads on the Web",
- "updated": "2026-11-29T21:13:45+00:00",
+ "updated": "2026-12-01T03:43:21+00:00",
  "count": 7,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "Search More American Champion Listings",
@@ -21,6 +21,16 @@
   }
  ],
  "listings": [
+  {
+   "title": "American Champion Citabria",
+   "url": "https://www.barnstormers.com/classified-2086481-Citabria.html",
+   "price": "$69,500,",
+   "price_value": 69500,
+   "location": "Virginia Beach, VA",
+   "date_posted": "November 30, 2026",
+   "date": "2026-11-30",
+   "site": "Barnstormers.com"
+  },
   {
    "title": "1966 American Champion Citabria",
    "url": "https://www.barnstormers.com/classified-2075356-1966-Citabria-7GCBC.html",
@@ -79,16 +89,6 @@
    "location": "Ashville, AL",
    "date_posted": "November 9, 2026",
    "date": "2026-11-09",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "American Champion Explorer",
-   "url": "https://www.barnstormers.com/classified-2020258-New-Experimental-Explorer.html",
-   "price": "$142,000",
-   "price_value": 142000,
-   "location": "Unknown",
-   "date_posted": "October 31, 2026",
-   "date": "2026-10-31",
    "site": "Barnstormers.com"
   }
  ]
