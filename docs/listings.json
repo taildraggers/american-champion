@@ -1,7 +1,7 @@
 {
  "version": 1,
  "page_title": "Other American Champion Ads on the Web",
- "updated": "2026-12-12T06:27:30+00:00",
+ "updated": "2026-12-13T05:08:56+00:00",
  "count": 7,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "Search More American Champion Listings",
@@ -21,6 +21,26 @@
   }
  ],
  "listings": [
+  {
+   "title": "1979 American Champion Decathlon",
+   "url": "https://www.barnstormers.com/classified-2088655-1979-8KCAB-Decathlon.html",
+   "price": "$95,500",
+   "price_value": 95500,
+   "location": "NM, AZ",
+   "date_posted": "December 12, 2026",
+   "date": "2026-12-12",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "American Champion Super Decathlon",
+   "url": "https://www.barnstormers.com/classified-2060826-Factory-new-Super-Decathlon.html",
+   "price": "Contact for price",
+   "price_value": 0,
+   "location": "Ashville, AL",
+   "date_posted": "December 12, 2026",
+   "date": "2026-12-12",
+   "site": "Barnstormers.com"
+  },
   {
    "title": "1975 American Champion Citabria",
    "url": "https://www.barnstormers.com/classified-2087744-1975-7GCBC-Citabria.html",
@@ -69,26 +89,6 @@
    "location": "Freetown, IN",
    "date_posted": "November 16, 2026",
    "date": "2026-11-16",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "1992 American Champion Super Decathlon",
-   "url": "https://www.barnstormers.com/classified-2041811-Super-Decathlon-1992.html",
-   "price": "$140,000",
-   "price_value": 140000,
-   "location": "Fulshear, TX",
-   "date_posted": "November 10, 2026",
-   "date": "2026-11-10",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "American Champion Super Decathlon",
-   "url": "https://www.barnstormers.com/classified-2060826-Factory-new-Super-Decathlon.html",
-   "price": "Contact for price",
-   "price_value": 0,
-   "location": "Ashville, AL",
-   "date_posted": "November 9, 2026",
-   "date": "2026-11-09",
    "site": "Barnstormers.com"
   }
  ]
